@@ -1,0 +1,47 @@
+.menu {
+  flex-grow: 0;
+}
+.navbar-nav {
+  gap: 50px;
+}
+.nav-drop {
+  display: flex;
+}
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.round {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  background-color: #df6951;
+  position: relative;
+}
+.round-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+.hero-click {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+.hero-btn {
+  background-color: #f1a501;
+}
+.card-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+.card-img {
+  height: 80px;
+  width: 80px;
+}
+.card {
+  align-items: center;
+}
